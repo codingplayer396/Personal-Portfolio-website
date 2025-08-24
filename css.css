@@ -1,0 +1,67 @@
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    img {
+      display: block;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    p {
+      max-width: 700px;
+      margin: 0 auto 20px;
+      line-height: 1.6;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    .square {
+      width: 100px;
+      height: 100px;
+      background-color: #3498db;
+      margin: 40px auto;
+      animation: moveSequence 6s ease-in-out forwards;
+    }
+
+    @keyframes moveSequence {
+      0% {
+        transform: translateX(0) rotate(0deg) scale(1);
+      }
+      25% {
+        transform: translateX(300px);
+      }
+      40% {
+        transform: translateX(0px);
+      }
+      55% {
+        transform: rotate(360deg);
+      }
+      70% {
+        transform: scaleY(0.1);
+      }
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    body.anim-done {
+      animation: bgBlue 1s forwards;
+    }
+    @keyframes bgBlue {
+      to {
+        background-color: #3498db;
+      }
+    }

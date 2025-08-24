@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Personal Portfolio</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+  <h1>My Personal Portfolio</h1>
+  <img src="https://yt3.ggpht.com/9FYf2YeUre4wnTUnT0G2aKt2ZGu7BB-V51DHdd7ho6KjIuiIuURIIcWJCNXuWvNYCVmhWqi5=s176-c-k-c0x00ffffff-no-rj-mo" alt="Profile Picture">
+
+  <!-- ✍️ Write your paragraphs here -->
+  <p>Hello! My name is Viraj Kumar. Welcome to my portfolio. I love coding, building creative websites, and learning new technologies.</p>
+  <p>This is my first portfolio project where I’m experimenting with animations, HTML, CSS, and JavaScript to make learning more fun.</p>
+  <p>In the future, I’ll be adding sections like <b>About Me</b>, <b>My Projects</b>, and <b>Contact</b>.</p>
+
+  <!-- Animation Square -->
+  <div class="square" id="square"></div>
+
+  <script>
+    const square = document.getElementById('square');
+    square.addEventListener('animationend', () => {
+      document.body.classList.add('anim-done');
+    });
+  </script>
+</body>
+</html>
+
